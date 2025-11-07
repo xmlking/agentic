@@ -31,7 +31,7 @@
 		"@ai-sdk/openai-compatible": "0.2.9",
 		"@biomejs/biome": "1.9.4",
 		"@modelcontextprotocol/sdk": "1.9.0",
-		"ai": "4.3.5",
+		"ai": "5.0.52",
 		"express": "5.1.0",
 		"ollama-ai-provider": "1.2.0",
 		"zod": "3.24.2"
